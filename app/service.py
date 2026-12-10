@@ -2,7 +2,7 @@
 import argparse, json, os, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-VERSION = '0.1.1'
+VERSION = '0.1.2'
 
 
 def health_payload(broken: bool, stage: str):
