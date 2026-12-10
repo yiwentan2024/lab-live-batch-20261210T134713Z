@@ -1,0 +1,17 @@
+test_health_degrades_when_broken (test_service.ServiceTests.test_health_degrades_when_broken) ... FAIL
+test_health_ok_when_not_broken (test_service.ServiceTests.test_health_ok_when_not_broken) ... ok
+test_version_exposed (test_service.ServiceTests.test_version_exposed) ... ok
+
+======================================================================
+FAIL: test_health_degrades_when_broken (test_service.ServiceTests.test_health_degrades_when_broken)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<repo>/tests/test_service.py", line 19, in test_health_degrades_when_broken
+    self.assertEqual(health_status(True), 503)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 500 != 503
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+FAILED (failures=1)
