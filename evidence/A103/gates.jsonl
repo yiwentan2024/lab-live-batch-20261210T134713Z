@@ -1,0 +1,2 @@
+{"evaluated_at": "2026-12-10T14:30:43Z", "exit_code": 0, "gate_id": "unit", "required": true, "status": "PASS"}
+{"evaluated_at": "2026-12-10T14:30:43Z", "exit_code": 0, "gate_id": "scan", "required": true, "status": "PASS"}
