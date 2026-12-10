@@ -1,1 +1,2 @@
 {"actor": "yiwentan2024", "decision": "RESOLVED", "decision_time": "2026-12-10T13:50:33Z", "disposition_id": "DISP-001", "effective": true, "reason": "handled; stage healthy", "signal_id": "health:dev:2026-12-10T13:50:01Z"}
+{"actor": "yiwentan2024", "decision": "RESOLVED", "decision_time": "2026-12-10T13:50:47Z", "disposition_id": "DISP-002", "effective": true, "reason": "handled; stage healthy", "signal_id": "health:qa:2026-12-10T13:50:01Z"}
