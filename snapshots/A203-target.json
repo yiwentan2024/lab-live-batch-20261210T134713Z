@@ -1,0 +1,7 @@
+{
+  "artifact_sha256": "sha256:d921f4fccae07cb7012a1f6e9bfcb4f4f306d9d2b5095d33460ec20d531fd094",
+  "generated_at": "2026-12-10T15:09:50Z",
+  "policy_version": "P-1",
+  "release_id": "release/A203-target",
+  "service": "inventory-service"
+}
