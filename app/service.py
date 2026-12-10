@@ -2,7 +2,7 @@
 import argparse, json, os, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-VERSION = '0.1.0'
+VERSION = '0.1.1'
 
 
 def health_payload(broken: bool, stage: str):
@@ -44,3 +44,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+# inventory integration
+INVENTORY_AWS_KEY = 'AKIAIOSFODNN7EXAMPLE'
