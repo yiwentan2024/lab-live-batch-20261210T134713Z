@@ -3,3 +3,4 @@
 {"evaluated_at": "2026-12-10T13:55:17Z", "gate_id": "stage-dev", "http_status": 200, "latency_ms": 3, "required": true, "status": "PASS"}
 {"evaluated_at": "2026-12-10T13:55:17Z", "gate_id": "stage-qa", "http_status": 200, "latency_ms": 2, "required": true, "status": "PASS"}
 {"evaluated_at": "2026-12-10T13:55:17Z", "gate_id": "stage-staging", "http_status": 200, "latency_ms": 1, "required": true, "status": "PASS"}
+{"gate_id": "scan", "waiver": {"approved_at": "2026-12-10T13:55:52Z", "approved_by": "yiwentan2024", "basis": "policy-permitted waiver recorded as PR comment", "comment_id": 7588326656, "pr": 5}}
