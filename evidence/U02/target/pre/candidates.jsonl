@@ -1,0 +1,3 @@
+{"candidate_id": "TC-U02-001", "disposition_id": "TDISP-U02-001", "signal_id": "health:dev:2026-12-10T15:39:36Z", "state": "RESOLVED"}
+{"candidate_id": "TC-U02-002", "disposition_id": "TDISP-U02-002", "signal_id": "health:qa:2026-12-10T15:39:36Z", "state": "RESOLVED"}
+{"candidate_id": "TC-U02-003", "disposition_id": "TDISP-U02-003", "signal_id": "health:staging:2026-12-10T15:39:36Z", "state": "RESOLVED"}
