@@ -1,0 +1,8 @@
+test_health_degrades_when_broken (test_service.ServiceTests.test_health_degrades_when_broken) ... ok
+test_health_ok_when_not_broken (test_service.ServiceTests.test_health_ok_when_not_broken) ... ok
+test_version_exposed (test_service.ServiceTests.test_version_exposed) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
