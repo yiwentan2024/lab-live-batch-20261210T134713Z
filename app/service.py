@@ -2,7 +2,7 @@
 import argparse, json, os, time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-VERSION = '0.1.1'
+VERSION = '0.1.2'
 
 
 def health_payload(broken: bool, stage: str):
@@ -10,7 +10,7 @@ def health_payload(broken: bool, stage: str):
 
 
 def health_status(broken: bool) -> int:
-    return 503 if broken else 200
+    return 500 if broken else 200
 
 
 class Handler(BaseHTTPRequestHandler):
