@@ -1,2 +1,5 @@
 {"evaluated_at": "2026-12-10T13:49:30Z", "exit_code": 0, "gate_id": "unit", "required": true, "status": "PASS"}
 {"evaluated_at": "2026-12-10T13:49:30Z", "exit_code": 0, "gate_id": "scan", "required": true, "status": "PASS"}
+{"evaluated_at": "2026-12-10T13:50:01Z", "gate_id": "stage-dev", "http_status": 200, "latency_ms": 5, "required": true, "status": "PASS"}
+{"evaluated_at": "2026-12-10T13:50:01Z", "gate_id": "stage-qa", "http_status": 200, "latency_ms": 2, "required": true, "status": "PASS"}
+{"evaluated_at": "2026-12-10T13:50:01Z", "gate_id": "stage-staging", "http_status": 200, "latency_ms": 2, "required": true, "status": "PASS"}
