@@ -1,0 +1,4 @@
+Vendored closure-audit module (byte-identical copies; digests below)
+sha256:f2435d54cf3d2daaff440d9df1379368a3d0cd9816ac5fa4adad047a10f9d572  closure_audit.py
+sha256:55c084bbd82b91d68ba7c814855d914f90c617ff6214b064496ff3a3a0689e53  collector.py
+sha256:1515f60e63151d25de9ab5fda8c94f22378d51bd3175da84226865ca30fcd233  run_audit.py
