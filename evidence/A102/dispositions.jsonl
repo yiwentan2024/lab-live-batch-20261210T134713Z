@@ -1,3 +1,4 @@
 {"actor": "yiwentan2024", "decision": "RESOLVED", "decision_time": "2026-12-10T14:25:49Z", "disposition_id": "DISP-001", "effective": true, "reason": "handled; stage healthy", "signal_id": "health:qa:2026-12-10T14:25:14Z"}
 {"actor": "yiwentan2024", "decision": "RESOLVED", "decision_time": "2026-12-10T14:26:02Z", "disposition_id": "DISP-002", "effective": true, "reason": "handled; stage healthy", "signal_id": "health:staging:2026-12-10T14:25:14Z"}
 {"actor": "yiwentan2024", "decision": "RESOLVED", "decision_time": "2026-12-10T14:26:22Z", "disposition_id": "DISP-003", "effective": true, "reason": "handled; stage healthy", "signal_id": "health:dev:2026-12-10T14:25:14Z"}
+{"actor": "yiwentan2024", "decision": "RESOLVED", "decision_time": "2026-12-10T14:26:36Z", "disposition_id": "DISP-004", "effective": true, "reason": "shift handover; also resolved", "signal_id": "health:dev:2026-12-10T14:25:14Z"}
